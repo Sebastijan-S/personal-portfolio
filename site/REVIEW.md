@@ -64,3 +64,5 @@ Granice: browser i dalje prijavljuje reduced motion; pun animirani režim / kret
 ## Zatvaranje runde
 
 Korisnik je zatim prihvatio trenutno stanje za sada i izričito zatražio commit / push na GitHub i gašenje porta. Provereni su radni folder, origin i main; fetch je potvrdio da udaljeni repo još nema istoriju. Odobreno je slanje ove iteracije. Pre čuvanja evidencije ugašen je isključivo Node portfolio preview proces, a port 4190 je potvrđeno zatvoren. Nije tražen deployment. Prethodni QA zapisi ostaju istorija provera i ne predstavljaju potvrdu završenog produkcijskog audita.
+
+Završna potvrda: implementacioni commit `77bb47e835d43c7ecee63de8e34248b286551ccf` uspešno je poslat na `origin/main`; lokalni i udaljeni SHA su jednaki. Port 4190 je ponovo proveren i zatvoren. Ovaj zapis se čuva zasebnim dokumentacionim commitom.

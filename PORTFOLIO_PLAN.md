@@ -22,7 +22,7 @@ U prethodnom pregledu ispravljen je Contact hover kontrast i uvedeni su meki eas
 | Faza 2 — konačni sajt | Cela stranica implementirana; trenutno stanje prihvaćeno za sada |
 | Aktivni obim | Sve sekcije iz odobrenog wireframe-a |
 | Sledeći korak | Rad pauziran do nove instrukcije; korekcije mogu ići po sekcijama |
-| Git / GitHub za portfolio | Odobreno čuvanje trenutne iteracije na `origin/main`; istorija udaljenog repozitorijuma proverena pre prvog slanja |
+| Git / GitHub za portfolio | Prvi sajt commit `77bb47e` uspešno poslat na `origin/main`; lokalni HEAD i GitHub SHA potvrđeni kao jednaki |
 | Lokalni pregled | Port 4190 ugašen 16.12.2026; ponovo pokrenuti po potrebi |
 | Deployment / sopstveni domen | Nije urađeno; čeka završno odobrenje |
 
@@ -389,6 +389,8 @@ Portfolio ima svoj zaseban lokalni Git repozitorijum na grani `main`. GitHub des
 
 Na kraju ove runde ugašen je isključivo provereni Node proces `scripts/preview.mjs` koji je slušao na 4190. Provereno je da port više nema listener. Za nastavak koristiti komande ispod / `site/README.md`.
 
+Implementacioni commit: [`77bb47e` — Build bilingual personal portfolio with approved sections](https://github.com/Sebastijan-S/personal-portfolio/commit/77bb47e835d43c7ecee63de8e34248b286551ccf). Normalni push na `main` je uspešan; SHA je potvrđen direktnim čitanjem udaljene grane. Deployment nije rađen.
+
 Za lokalni pregled preferirati integrisani browser. Google Chrome koristiti ako integrisani nije dostupan ili ne podržava potrebnu proveru. Ne koristiti Brave. Ako browser QA nije dostupan, navesti šta je provereno drugim putem i šta još nije vizuelno potvrđeno; ne izmišljati rezultate.
 
 Postojeće komande za reference:
@@ -475,7 +477,7 @@ Kod prenosa ne treba dostavljati `node_modules`, `.next`, `out`, `.env` fajlove 
 | Obim ovog koraka | Korisnik izričito odobrio izradu ostatka sajta odjednom; sledi zajednički pregled i korekcije po sekcijama |
 | Easing svih animacija | Potvrđeno pri drugom pregledu; zajednička kriva i trajanja uvedeni, pravilo važi i za buduće sekcije |
 | Profilna / kontakt lepeza | Raspored korisniku odgovara; dorađeni su meko otvaranje i zatvaranje |
-| GitHub destinacija | Korisnik dostavio `Sebastijan-S/personal-portfolio`; origin postavljen, ništa poslato |
+| GitHub destinacija | `Sebastijan-S/personal-portfolio`, `main`; implementacija sačuvana commitom `77bb47e` i normalnim push-om |
 | Zatvaranje trenutne iteracije | Korisnik prihvatio stanje za sada i izričito odobrio commit / push na `main`; lokalni port 4190 ugašen |
 
 ### Pravilo ažuriranja pri nastavku
