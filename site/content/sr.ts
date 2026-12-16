@@ -1,0 +1,58 @@
+import type { Copy } from './en';
+
+export const sr: Copy = {
+  navigation: 'Glavna navigacija',
+  nav: { work: 'Rad', services: 'Usluge', contact: 'Kontakt', about: 'O meni' },
+  home: 'Sebastijan Sekosan — nazad na vrh',
+  skip: 'Pređi na sadržaj',
+  language: 'Jezik sadržaja',
+  openMenu: 'Otvori meni',
+  closeMenu: 'Zatvori meni',
+  menu: 'Meni',
+  close: 'Zatvori',
+  eyebrow: 'Web i app razvoj / Web i UI dizajn',
+  title: 'Sajtovi i aplikacije, pažljivo osmišljeni.',
+  titleLines: ['Sajtovi i aplikacije,', 'pažljivo osmišljeni.'],
+  description: 'Razvoj, dizajn i prilagođena digitalna rešenja. Od jasne ideje do smislenog digitalnog iskustva.',
+  workCta: 'Pogledaj projekte',
+  contactCta: 'Razgovarajmo',
+  signature: 'Developer i dizajner',
+  portfolio: 'Lični portfolio',
+  profileLinks: 'Kontaktiraj Sebastijana',
+  toggleLinks: 'Prikaži ili sakrij kontakt linkove',
+  email: 'Pošalji email',
+  titleMetadata: 'Sebastijan Sekosan — Web i app developer',
+  work: { eyebrow: 'Stvarni projekti', title: 'Odabrani radovi.' },
+  services: {
+    eyebrow: 'Šta mogu da ponudim', title: 'Usluge.',
+    items: [
+      { title: 'Razvoj sajtova', description: 'Sajtovi prilagođeni sadržaju, potrebama i ciljevima projekta.' },
+      { title: 'Razvoj aplikacija', description: 'Aplikacije osmišljene oko konkretnog zadatka korisnika.' },
+      { title: 'Web i UI dizajn', description: 'Jasna struktura, vizuelna hijerarhija i upotrebljivi interfejsi.' },
+      { title: 'Prilagođena digitalna rešenja', description: 'Digitalna rešenja prilagođena specifičnim potrebama projekta.' },
+    ],
+  },
+  process: {
+    eyebrow: 'Tok saradnje', title: 'Kako bismo radili.',
+    steps: [
+      { title: 'Dogovor', description: 'Ciljevi, obim i prioriteti projekta.' },
+      { title: 'Dizajn', description: 'Struktura, izgled i potvrda pravca.' },
+      { title: 'Razvoj', description: 'Izrada i pregled dogovorenog rešenja.' },
+      { title: 'Isporuka', description: 'Završne provere i predaja projekta.' },
+    ],
+    note: 'Pregledaš rad u svakoj fazi pre nego što nastavimo na sledeću.',
+  },
+  contactSection: {
+    eyebrow: 'Kontakt', title: 'Hajde da napravimo nešto smisleno.',
+    titleLines: ['Hajde da napravimo', 'nešto smisleno.'],
+    mobileTitleLines: ['Napravimo nešto', 'smisleno.'],
+    invitation: 'Kratko opiši ideju, cilj i okvir projekta.',
+    profiles: 'Profili na mreži',
+  },
+  about: {
+    eyebrow: 'O meni', titleLines: ['Iza svakog rešenja,', 'stoji osoba.'],
+    lead: 'Web i app razvoj. Web i UI dizajn. Prilagođena digitalna rešenja.',
+    body: 'Ja sam Sebastijan Sekosan, developer i dizajner. Moj doprinos projektima Vule Still i ShiftFlow obuhvata UI dizajn i kompletan razvoj aplikacija.',
+  },
+  footer: { description: 'Web i app razvoj · Web i UI dizajn', backToTop: 'Nazad na vrh' },
+};

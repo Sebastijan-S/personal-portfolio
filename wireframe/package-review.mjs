@@ -1,0 +1,13 @@
+import {readFile,writeFile} from 'node:fs/promises';
+import {dirname,join} from 'node:path';
+import {fileURLToPath} from 'node:url';
+const root=dirname(fileURLToPath(import.meta.url));
+const assets={};
+for(const file of ['desktop-en.svg','desktop-sr.svg','mobile-en.svg','mobile-sr.svg','menu-en.svg','menu-sr.svg'])assets[file]='data:image/svg+xml;base64,'+(await readFile(join(root,file))).toString('base64');
+assets['assets/sebastijan-profile.webp']='data:image/webp;base64,'+(await readFile(join(root,'assets','sebastijan-profile.webp'))).toString('base64');
+let html=await readFile(join(root,'index.html'),'utf8');
+html=html.replace('<link rel="stylesheet" href="review.css">',`<style>${await readFile(join(root,'review.css'),'utf8')}</style>`);
+html=html.replace('<script src="review.js"></script>',`<script>globalThis.wireframeAssets=${JSON.stringify(assets)};</script><script>${await readFile(join(root,'review.js'),'utf8')}</script>`);
+for(const [file,uri] of Object.entries(assets))html=html.replaceAll(`src="${file}"`,`src="${uri}"`).replaceAll(`href="${file}"`,`href="${uri}"`);
+await writeFile(join(root,'PORTFOLIO_WIREFRAME.html'),html);
+console.log('Packaged standalone local review: PORTFOLIO_WIREFRAME.html');

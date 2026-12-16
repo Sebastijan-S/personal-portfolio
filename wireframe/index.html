@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="sr-Latn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Lokalni desktop i mobilni wireframe ličnog portfolija Sebastijana Sekosana. Faza 0, za pregled.">
+  <title>Sebastijan Sekosan — Wireframe / Faza 0</title>
+  <link rel="stylesheet" href="review.css">
+</head>
+<body>
+  <a class="skip" href="#canvas">Pređi na wireframe</a>
+  <header class="review-header">
+    <div class="identity"><img class="profile-photo" src="assets/sebastijan-profile.webp" alt="Profilna fotografija Sebastijana Sekosana" width="44" height="44"><div><strong>SEBASTIJAN SEKOSAN</strong><span>LIČNI PORTFOLIO / RADNI KONCEPT</span></div></div>
+    <span class="phase">FAZA 0 · ZA PREGLED</span>
+  </header>
+  <main>
+    <div class="intro"><div><p class="eyebrow">WIREFRAME · V03</p><h1>Struktura pre detalja.</h1><p>Raspored, hijerarhija i tok jedne stranice. Sadržaj je predlog;<br class="desktop-break"> precrtana polja označavaju materijal koji tek treba dodati.</p></div><p class="scope">Desktop + mobile<br>EN / SR · originalni koncept<br>Bez produkcijske implementacije</p></div>
+    <div class="toolbar" aria-label="Kontrole wireframea">
+      <div class="view-controls" role="group" aria-label="Prikaz"><button data-view="desktop" aria-pressed="true">Desktop <span>1440</span></button><button data-view="mobile" aria-pressed="false">Mobile <span>390</span></button><button data-view="menu" aria-pressed="false">Mobilni meni</button><button data-view="compare" aria-pressed="false">Poređenje</button></div>
+      <div class="right-controls"><div class="languages" role="group" aria-label="Jezik sadržaja"><button data-lang="en" aria-pressed="true">EN</button><button data-lang="sr" aria-pressed="false">SR</button></div><button id="zoom-toggle" aria-pressed="false" aria-label="Prikaži wireframe u punoj veličini">100%</button><button id="notes-toggle" aria-pressed="true">Beleške</button><a id="download" href="desktop-en.svg" download>Sačuvaj SVG</a></div>
+    </div>
+    <div class="workspace">
+      <aside id="notes" aria-label="Struktura i dizajnerske beleške">
+        <p class="eyebrow">TOK STRANICE</p>
+        <nav id="section-nav" aria-label="Sekcije wireframea"></nav>
+        <div class="note-card"><p class="eyebrow">DIZAJNERSKA BELEŠKA</p><h2 id="note-title">Prvi utisak</h2><p id="note-copy"></p><div class="note-detail"><strong>Na mobilnom</strong><p id="note-mobile"></p></div><div class="note-detail"><strong>Predlog kretanja</strong><p id="note-motion"></p></div></div>
+        <p id="contact-links" class="verified-links" hidden><a href="mailto:sebastian@sningenia.com">sebastian@sningenia.com</a><a href="https://www.linkedin.com/in/sebastijan-sekosan" target="_blank" rel="noopener noreferrer">LinkedIn profil</a><a href="https://github.com/Sebastijan-S" target="_blank" rel="noopener noreferrer">GitHub profil</a><a href="https://www.instagram.com/sebastijan_99/" target="_blank" rel="noopener noreferrer">Instagram @sebastijan_99</a></p><button class="text-button" id="open-decisions">Obrazloženje i otvorene stavke</button>
+        <p class="sidebar-foot">Geometrija je low-fidelity. Fontovi, razmaci i nijanse prikazuju smer, a nisu konačan design system.</p>
+      </aside>
+      <section id="canvas" class="canvas" tabindex="-1" aria-label="Vizuelni wireframe">
+        <div class="canvas-caption"><span id="canvas-label">DESKTOP / 1440 PX</span><span>SKROLOVANJE KROZ CELU STRANICU</span></div>
+        <p id="menu-explanation" class="menu-explanation" hidden><strong>Zaseban prikaz otvorenog mobilnog menija.</strong> Dugme CLOSE MENU / ZATVORI MENI zatvara navigaciju i vraća posetioca na sadržaj. Ovo nije sekcija portfolija; na budućem sajtu pojavljuje se tek kada se otvori meni.</p><div class="artboard-scroll"><div class="artboards" id="artboards">
+          <figure id="desktop-board"><figcaption>DESKTOP · 1440</figcaption><img id="desktop-image" src="desktop-en.svg" alt="Desktop wireframe: navigacija, uvod, projekti, usluge, proces, kontakt, o meni i podnožje." width="1440" height="5080"></figure>
+          <figure id="mobile-board" hidden><figcaption>MOBILE · 390</figcaption><img id="mobile-image" src="mobile-en.svg" alt="Mobilni wireframe istih sekcija, u jednoj koloni sa sažetom navigacijom." width="390" height="4560"></figure>
+          <figure id="menu-board" hidden><figcaption>MOBILNI MENI · OTVORENO STANJE</figcaption><img id="menu-image" src="menu-en.svg" alt="Zaseban prikaz otvorenog mobilnog menija sa profilnom fotografijom i dugmetom za zatvaranje." width="390" height="650"></figure>
+        </div></div>
+        <p class="canvas-foot">Prikaz služi za odobrenje strukture. Projekti su označeni Live i imaju opise doprinosa. Fotografije projekata, case study stranice i biografija dopunjuju se kasnije.</p>
+      </section>
+    </div>
+    <section class="decisions" id="decisions" aria-labelledby="decisions-title">
+      <div class="decisions-heading"><p class="eyebrow">ZAJEDNIČKA OSNOVA</p><h2 id="decisions-title">Zašto ovaj raspored.</h2><p>Od jasnog pozicioniranja, preko stvarnog rada, do razgovora o projektu.</p></div>
+      <div class="decision-grid">
+        <article><h3>Rad pre objašnjavanja</h3><p>Selected Work dolazi odmah iza hero sekcije, zatim usluge, proces i kontakt. About Me je pomeren na kraj, neposredno pre footera, kako bi lična priča imala manji prioritet.</p></article>
+        <article><h3>Jedan jasan sledeći korak</h3><p>Hero vodi ka projektima i kontaktu. Kontakt dolazi nakon procesa, pre kratkog predstavljanja na kraju. Email ostaje primarni kanal. LinkedIn, GitHub i Instagram ostaju dopunski linkovi.</p></article>
+        <article><h3>Mobile je isti narativ</h3><p>Sve sekcije ostaju dostupne. Dve projektne kolone postaju jedna; usluge i proces se slažu vertikalno. Navigacija koristi naziv, EN/SR i meni sa istim sidrima.</p></article>
+        <article><h3>Pokret sa svrhom</h3><p>Video referenca za kasniju fazu obuhvata interaktivni naslov i efekat na profilnoj. Proces dobija predlog male profilne koja prati korake sleva nadesno, odnosno odozgo nadole na telefonu. Cartoon verzija je opcija; obična profilna je dovoljno dobro početno rešenje. Uz reduced motion zadržati statičan prikaz.</p></article>
+        <article><h3>Dva jezika, ista struktura</h3><p>EN je podrazumevan; SR koristi latinicu. Promena jezika zadržava trenutnu sekciju. Kasnije prevoditi i SEO naslov, opis, alt tekst i pristupačna imena. Predlog naslova: „Sebastijan Sekosan — Web & App Developer”.</p></article>
+        <article><h3>Pre finalnog sadržaja</h3><p>Oba projekta su Live prema tvojoj potvrdi. Opisi i doprinosi su pripremljeni iz projektnih materijala; ShiftFlow nema javni link. Kasnije dodajemo prikaze projekata, case study stranice i biografiju. Instagram je @sebastijan_99.</p></article>
+      </div>
+      <div class="approval"><span>TAČKA ZA PREGLED</span><p>Odobravaju se struktura, odnos elemenata i tok. Sledeća faza je dokumentacija, tek nakon tvog eksplicitnog odobrenja.</p></div>
+    </section>
+  </main>
+  <footer class="review-footer">SEBASTIJAN SEKOSAN / PERSONAL PORTFOLIO <span>FAZA 0 · LOKALNI WIREFRAME</span></footer>
+  <script src="review.js"></script>
+</body>
+</html>

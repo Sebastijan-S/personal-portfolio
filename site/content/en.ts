@@ -1,0 +1,58 @@
+export const en = {
+  navigation: 'Main navigation',
+  nav: { work: 'Work', services: 'Services', contact: 'Contact', about: 'About' },
+  home: 'Sebastijan Sekosan — back to top',
+  skip: 'Skip to content',
+  language: 'Content language',
+  openMenu: 'Open menu',
+  closeMenu: 'Close menu',
+  menu: 'Menu',
+  close: 'Close',
+  eyebrow: 'Web & app development / Web & UI design',
+  title: 'Websites & apps, thoughtfully built.',
+  titleLines: ['Websites & apps,', 'thoughtfully built.'],
+  description: 'Development, design and custom digital solutions. From a clear idea to a purposeful digital experience.',
+  workCta: 'View selected work',
+  contactCta: 'Discuss a project',
+  signature: 'Developer & designer',
+  portfolio: 'Personal portfolio',
+  profileLinks: 'Contact Sebastijan',
+  toggleLinks: 'Show or hide contact links',
+  email: 'Send an email',
+  titleMetadata: 'Sebastijan Sekosan — Web & App Developer',
+  work: { eyebrow: 'Real projects', title: 'Selected work.' },
+  services: {
+    eyebrow: 'How I can help', title: 'Services.',
+    items: [
+      { title: 'Web Development', description: 'Websites shaped around your content, needs and project goals.' },
+      { title: 'App Development', description: 'Applications designed around a specific user task.' },
+      { title: 'Web & UI Design', description: 'Clear structure, visual hierarchy and usable interfaces.' },
+      { title: 'Custom Digital Solutions', description: 'Digital solutions tailored to the specific needs of a project.' },
+    ],
+  },
+  process: {
+    eyebrow: 'Work process', title: 'How we would work.',
+    steps: [
+      { title: 'Define', description: 'Goals, scope and project priorities.' },
+      { title: 'Design', description: 'Structure, visual direction and agreement.' },
+      { title: 'Build', description: 'Development and review of the agreed solution.' },
+      { title: 'Deliver', description: 'Final checks and project handoff.' },
+    ],
+    note: 'You review the work at each stage before we move on.',
+  },
+  contactSection: {
+    eyebrow: 'Contact', title: 'Let’s make something useful.',
+    titleLines: ['Let’s make', 'something useful.'],
+    mobileTitleLines: ['Let’s make', 'something useful.'],
+    invitation: 'Share a little about your idea, goals and project scope.',
+    profiles: 'Find me online',
+  },
+  about: {
+    eyebrow: 'About me', titleLines: ['A person behind', 'the work.'],
+    lead: 'Web & app development. Web & UI design. Custom digital solutions.',
+    body: 'I’m Sebastijan Sekosan, a developer and designer. My contribution to Vule Still and ShiftFlow includes UI design and full-stack development.',
+  },
+  footer: { description: 'Web & app development · Web & UI design', backToTop: 'Back to top' },
+};
+
+export type Copy = typeof en;

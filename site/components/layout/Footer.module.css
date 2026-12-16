@@ -1,0 +1,7 @@
+.footer { display: flex; justify-content: space-between; align-items: center; gap: 40px; padding-block: 36px 48px; }
+.name { margin: 0; font-size: 1rem; line-height: 1.6; }
+.description { color: var(--color-muted); font-size: .8125rem; line-height: 1.8; margin: 6px 0 0; }
+.backToTop { min-height: 44px; display: inline-flex; align-items: center; gap: 20px; font-size: .875rem; white-space: nowrap; }
+.backToTop svg { width: 18px; height: 18px; transform: rotate(-90deg); }
+.backToTop:hover { color: var(--color-accent); }
+@media (max-width: 599px) { .footer { align-items: flex-start; flex-direction: column; gap: 20px; padding-block: 28px 32px; } }

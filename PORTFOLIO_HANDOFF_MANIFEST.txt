@@ -1,0 +1,43 @@
+Personal Portfolio — handoff snapshot
+Plan: v1.0, pending user review; wireframe v03 approved.
+Created: 2026-12-16
+No node_modules, .next, out, .env files, Git metadata or credentials.
+
+AGENTS.md
+hero-preview/.gitignore
+hero-preview/app/globals.css
+hero-preview/app/layout.tsx
+hero-preview/app/page.tsx
+hero-preview/next.config.ts
+hero-preview/package-lock.json
+hero-preview/package.json
+hero-preview/public/profile.webp
+hero-preview/README.md
+hero-preview/serve.mjs
+hero-preview/tsconfig.json
+NEW_CHAT_START.md
+PORTFOLIO_PLAN.md
+reference-assets/animation-reference.mp4
+reference-assets/ORIGINAL_MASTER_PROMPT.md
+reference-assets/theme-reference.png
+TECHNOLOGY_PROPOSAL.md
+VISUAL_DECISIONS.md
+WIREFRAME_FEEDBACK.md
+WIREFRAME_REVIEW_V03.md
+wireframe/assets/sebastijan-profile.jpg
+wireframe/assets/sebastijan-profile.webp
+wireframe/desktop-en.svg
+wireframe/desktop-sr.svg
+wireframe/draw-wireframes.mjs
+wireframe/index.html
+wireframe/menu-en.svg
+wireframe/menu-sr.svg
+wireframe/mobile-en.svg
+wireframe/mobile-sr.svg
+wireframe/package-review.mjs
+wireframe/PORTFOLIO_WIREFRAME.html
+wireframe/project-content.mjs
+wireframe/review.css
+wireframe/review.js
+wireframe/serve.mjs
+wireframe/WIREFRAME_NOTES.md
