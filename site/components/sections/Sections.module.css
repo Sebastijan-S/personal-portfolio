@@ -17,8 +17,7 @@
 .role { margin: 14px 0 22px; font-size: .875rem; line-height: 1.7; color: var(--color-muted); }
 .projectDescription { margin: 0; padding-top: 22px; border-top: 1px solid var(--color-border); max-width: 52ch; font-size: 1rem; line-height: 1.85; color: var(--color-muted); }
 .serviceList { list-style: none; padding: 0; margin: 0; }
-.serviceList > li { border-top: 1px solid var(--color-border); }
-.serviceRow { padding-block: 30px; display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: 64px; }
+.serviceRow { border-top: 1px solid var(--color-border); padding-block: 30px; display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: 64px; }
 .serviceTitle { font-weight: 400; font-size: clamp(1.5rem, 2.3vw, 2.125rem); line-height: 1.35; letter-spacing: -.035em; margin: 0; }
 .serviceDescription { font-size: 1rem; line-height: 1.85; color: var(--color-muted); margin: 0; max-width: 43ch; }
 .contactHeading { margin-bottom: 48px; }
@@ -35,24 +34,22 @@
 .profileLink { width: 48px; height: 48px; display: grid; place-items: center; border: 1px solid var(--color-border); border-radius: 50%; color: var(--color-foreground); }
 .profileLink:hover, .profileLink:focus-visible { border-color: var(--color-accent); background: var(--color-surface); color: var(--color-accent); }
 .invitation { margin: 0; color: var(--color-muted); font-size: 1rem; line-height: 1.85; }
-.aboutGrid { display: grid; grid-template-columns: minmax(210px, .72fr) minmax(0, 2fr); gap: 64px; align-items: start; }
-.aboutIdentity { display: flex; flex-direction: column; align-items: flex-start; }
-.aboutPhoto { width: 80px; height: 80px; object-fit: cover; border: 1px solid var(--color-border); border-radius: 50%; margin-top: 48px; }
-.aboutName { font-size: 1rem; margin: 20px 0 0; line-height: 1.6; }
-.aboutContent > h2 > span { display: block; }
-.aboutLead { font-size: 1.25rem; line-height: 1.7; max-width: 36ch; margin: 32px 0 0; }
-.aboutBody { font-size: 1rem; line-height: 1.9; color: var(--color-muted); max-width: 55ch; margin: 24px 0 0; }
+.about { text-align: center; }
+.aboutIdentity { margin-bottom: 36px; }
+.aboutPhoto { width: 80px; height: 80px; object-fit: cover; border: 1px solid var(--color-border); border-radius: 50%; margin-inline: auto; }
+.aboutName { font-size: 1rem; margin: 14px 0 0; line-height: 1.6; }
+.about > h2 > span { display: block; }
+.aboutLead { font-size: 1.25rem; line-height: 1.7; max-width: 36ch; margin: 32px auto 0; }
+.aboutBody { font-size: 1rem; line-height: 1.9; color: var(--color-muted); max-width: 55ch; margin: 24px auto 0; }
 @media (max-width: 1100px) {
   .projects { gap: 28px; }
   .serviceRow { gap: 40px; }
-  .aboutGrid { grid-template-columns: minmax(180px, .7fr) minmax(0, 2fr); gap: 40px; }
 }
 @media (max-width: 959px) {
   .projects { grid-template-columns: 1fr; gap: 56px; }
   .projectDescription { max-width: 60ch; }
   .serviceRow { gap: 32px; }
   .serviceTitle { font-size: 1.5rem; }
-  .aboutGrid { grid-template-columns: minmax(150px, .7fr) minmax(0, 2fr); gap: 32px; }
 }
 @media (max-width: 599px) {
   .section { padding-block: 64px; }
@@ -74,11 +71,8 @@
   .emailLink { min-height: 76px; padding: 22px 18px; gap: 14px; font-size: clamp(1.125rem, 4.7vw, 1.625rem); }
   .emailLink > svg { width: 22px; height: 22px; }
   .contactMeta { align-items: flex-start; flex-direction: column; margin-top: 24px; }
-  .aboutGrid { display: flex; flex-direction: column; gap: 32px; }
-  .aboutIdentity { display: grid; grid-template-columns: 56px 1fr; column-gap: 16px; align-items: center; }
-  .aboutIdentity .eyebrow { grid-column: 1 / -1; margin-bottom: 30px; }
-  .aboutPhoto { width: 56px; height: 56px; margin: 0; }
-  .aboutName { margin: 0; }
+  .aboutIdentity { margin-bottom: 28px; }
+  .aboutPhoto { width: 56px; height: 56px; }
   .aboutLead { font-size: 1.125rem; margin-top: 26px; }
   .aboutBody { margin-top: 20px; }
 }

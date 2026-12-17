@@ -1,14 +1,14 @@
 # Personal portfolio — centralni plan projekta
 
 **Vlasnik:** Sebastijan Sekosan  
-**Verzija plana:** 1.6 — odobren vizuelni pregled i završne korekcije 17.12.2026.
+**Verzija plana:** 1.7 — potvrđeni ulasci sekcija i centrirano predstavljanje 17.12.2026.
 
 **Kreirano:** 16.12.2026.  
 **Radni folder:** `C:/Users/Cebo/Documents/ChatGPT/Personal-Portfolio`
 
 ## 1. Trenutno stanje i pravilo nastavka
 
-**Korisnik je 17.12.2026. prihvatio izgled i sadržaj stranice i nastavio pregled animacija. Potvrdio je jednokratnu animaciju Toka saradnje od Dogovora do Isporuke. Poziv za opis projekta koristi neutralnu boju teksta.**
+**Korisnik je 17.12.2026. potvrdio ulaske Radova i Usluga sa pragom vidljivosti oko 30%, centrirano predstavljanje i jednokratnu animaciju Toka saradnje. Odobrio je slanje ove verzije na `main`.**
 
 Implementiran je ceo odobreni redosled **Navbar → Hero → Selected Work → Services → How we would work → Contact → About Me → Footer**. GitHub destinacija je `https://github.com/Sebastijan-S/personal-portfolio.git`, podrazumevana grana `main`.
 
@@ -22,7 +22,7 @@ U prethodnom pregledu ispravljen je Contact hover kontrast i uvedeni su meki eas
 | Izolovana proba navbar + hero | POSTOJI; nije konačna implementacija |
 | Faza 2 — konačni sajt | Cela stranica implementirana; trenutno stanje prihvaćeno za sada |
 | Aktivni obim | Sve sekcije iz odobrenog wireframe-a |
-| Sledeći korak | Rad na animacijama u novom chatu prema `NEW_CHAT_START.md` |
+| Sledeći korak | Pregled predloga za hover interakcije hero naslova i navigacije |
 | Git / GitHub za portfolio | Prvi sajt commit `77bb47e` uspešno poslat na `origin/main`; lokalni HEAD i GitHub SHA potvrđeni kao jednaki |
 | Lokalni pregled | Port 4190 ponovo pokrenut 17.12.2026. |
 | Deployment / sopstveni domen | Nije urađeno; čeka završno odobrenje |
@@ -151,7 +151,7 @@ Kontakt koristi tri ikonice iz hero lepeze, sa pristupačnim imenima profila. Po
 
 ### About Me i Footer
 
-About ostaje na kraju, sa malom fotografijom i proširenim predstavljanjem na oba jezika. Sebastijan radi samostalno pod freelance brendom SN Ingenia. Tekst opisuje direktnu saradnju sa klijentima, dizajn i razvoj i potvrđene doprinose projektima Vule Still i ShiftFlow.
+About ostaje na kraju, sa malom fotografijom i proširenim predstavljanjem na oba jezika. Fotografija, ime i tekst su centrirani u jednoj koloni. Sebastijan radi samostalno pod freelance brendom SN Ingenia. Tekst opisuje direktnu saradnju sa klijentima, dizajn i razvoj i potvrđene doprinose projektima Vule Still i ShiftFlow.
 
 Footer sadrži ime, opis freelance rada, vezu ka SN Ingenia, povratak na vrh i kratku napomenu o privatnosti za upite mejlom.
 
@@ -217,7 +217,7 @@ Ovo su početna implementaciona pravila za pregled; raspored prilagoditi sadrža
 
 **Dodatno potvrđeno 16.12.2026:** sve postojeće i buduće animacije imaju meko ubrzavanje i usporavanje, uključujući zatvaranje i povratak u osnovno stanje. Zajednička kriva je `cubic-bezier(0.4, 0, 0.2, 1)`: kontrole oko 240–280 ms, otkrivanje oko 440 ms, lepeza sa razmakom 40 ms između linkova. Vrednosti su centralizovane u `site/lib/motion.ts` i CSS tokenima `site/app/globals.css`. Kontinuirano praćenje pokazivača koristi prigušen spring bez poskakivanja. Ne uvoditi naglo pojavljivanje novih sekcija ili kontrola.
 
-Reduced motion zadržava miran raspored bez prostornog pomeranja; diskretan opacity / color fade od 160 ms je dozvoljen i sprečava naglo pojavljivanje linkova. Slova i dalje ne putuju, a glatki scroll i pomeranje CTA strelice su isključeni.
+Reduced motion zadržava miran raspored za uobičajene efekte. Diskretan opacity / color fade od 160 ms je dozvoljen. Slova, glatko skrolovanje i pomeranje CTA strelice tada su isključeni. Potvrđeni ulasci Radova i Usluga i jednokratni Tok saradnje aktivni su i u ovom režimu.
 
 Lokalna video referenca: [reference-assets/animation-reference.mp4](reference-assets/animation-reference.mp4), oko 26,4 s, 1920 × 928. Pregledati video kada se radi relevantna animacija; beleške su vodič, ne dokaz o izvornom kodu sajta iz reference.
 
@@ -226,7 +226,9 @@ Lokalna video referenca: [reference-assets/animation-reference.mp4](reference-as
 | Profilna i okolni linkovi | Fotografija menja veličinu; ovalni linkovi se šire u lepezu i povlače; kratki opisi na hover/focus | Oko 0–5 s i 17,5–25 s. Koristiti samo korisnikove potvrđene kanale: email, LinkedIn, GitHub, Instagram; ne preuzimati tuđe Figma/Dribbble profile. Fotografija ostaje mala u našem rasporedu. |
 | Hero naslov | Blago pomeranje / naginjanje pojedinačnih slova u blizini pokazivača, uz mirno vraćanje | Oko 5–10 s. Nije zamena za čitljiv naslov niti automatski typewriter. Tačan intenzitet i odziv ocenjujemo tokom Hero sekcije. |
 | Navbar pri skrolu | Diskretan prelaz sticky navigacije u sažet kontakt prikaz, kao karakter kretanja reference | Oko 12,5–15 s. Sačuvati odobrene stavke, jezik i identitet. Tačan vizuelni prelaz dati na pregled u Navbar fazi; ne kopirati celu tuđu navigaciju. |
-| Radovi | Referenca pokazuje horizontalno kretanje, perspektivu i prevlačenje prikaza projekata | Oko 12,5–15 s. Odobreni wireframe trenutno ima dve projektne kolone. **Ne menjati ga automatski u beskonačni karusel niti umnožavati projekte da bi izgledalo da ih ima više.** Konkretan način primene uskladiti pri pregledu Selected Work. |
+| Radovi | Naslov i dve kartice ulaze odozdo kao celina | Ulazak kreće kada je oko 30% sekcije u kadru. Na kratkim ekranima prag se prilagođava dostupnoj visini prikaza. |
+| Usluge | Nazivi ulaze sleva, opisi zdesna | Prag sekcije je oko 30%. Redovi potom ulaze kako dolaze u kadar. |
+| Kontakt i About | Statičan prikaz pri skrolovanju | Fotografija, ime i tekst u About sekciji dele istu centralnu osu. |
 | Work Process | Mala profilna iznad linije ide sleva nadesno kroz Define / Design / Build / Deliver | Korisnikov poseban zahtev. Na telefonu prati vertikalan tok. Cartoon obrada samo male profilne je opcija; obična profilna je izričito prihvatljiva. Dodatni MCP nije potreban. |
 | Mobilni meni | Meko otvaranje i zatvaranje, bez pomeranja osnovnog sadržaja | 280 ms sa zajedničkim easing-om; reduced-motion opacity fade 160 ms. Escape, fokus i pristupačnost imaju prednost nad efektom. |
 | Ostali ulasci i hover | Diskretni, kratki, bez sakrivanja ključnog sadržaja | Početni predlog 350–450 ms i do 8–12 px pomeraja. Vrednosti su polazne, ne nepromenljive specifikacije. |
@@ -235,7 +237,7 @@ Lokalna video referenca: [reference-assets/animation-reference.mp4](reference-as
 
 - Motion value / spring pristup za česte pointer promene; izbegavati React re-render za svaki pokret miša i stalno čitanje layout-a u petlji.
 - Prednost imaju `transform` i `opacity`. Ne animirati veliki broj geometrijskih svojstava koji izazivaju preslagivanje.
-- Uz `prefers-reduced-motion` uobičajeni prostorni ulasci su statični. Tok saradnje zadržava potvrđeni jednokratni prolaz.
+- Uz `prefers-reduced-motion` prostorni efekti su statični, uz potvrđene ulaske Radova i Usluga i jednokratni prolaz Toka saradnje.
 - Touch dobija smislen tap/focus pristup linkovima, bez zavisnosti od hover-a.
 - H1 ostaje jedan čitljiv, pristupačno imenovan naslov; vizuelni spanovi slova ne smeju izazivati duplirano ili slovo-po-slovo čitanje.
 - Tok saradnje se pokreće jednom kad profilna na početnoj tački dostigne sredinu ekrana.
@@ -355,11 +357,11 @@ Ne praviti unapred praznu zbirku komponenti i nepotrebne apstrakcije. Kod iz `he
 | 0 | Minimalna zajednička osnova | Napravljena u `site/` | Lokalni fontovi, tokeni, EN/SR, statički export, lokalni Git |
 | 1 | Navbar + mobilni meni + EN/SR kontrola | Implementirano za pregled | Čeka korisnikove korekcije / vizuelno odobrenje |
 | 2 | Hero + dogovorene interakcije | Implementirano za pregled | Uključeno novom instrukcijom; čeka korisnikovo vizuelno odobrenje |
-| 3 | Selected Work | Implementirano za pregled | Dve kolone / mobile jedna; stvarni postojeći materijali, oba projekta Live i bez linkova |
-| 4 | Services | Implementirano za pregled | Četiri usluge, bez uklonjenog uvoda |
+| 3 | Selected Work | Ulazak potvrđen | Naslov i dve kartice ulaze zajedno odozdo, na pragu oko 30% sekcije |
+| 4 | Services | Ulazak potvrđen | Četiri reda sa nazivima sleva i opisima zdesna, posle praga oko 30% sekcije |
 | 5 | How we would work | Animacija potvrđena | Jedan automatski prolaz od pet sekundi, od sredine ekrana do Isporuke |
-| 6 | Contact | Implementirano za pregled | Potvrđen email i tri dodatna profila |
-| 7 | About Me | Implementirano za pregled | Kratak istinit EN/SR tekst; opciona lična dopuna pri pregledu |
+| 6 | Contact | Potvrđeno | Statičan pri skrolovanju, sa potvrđenim emailom i tri profila |
+| 7 | About Me | Potvrđeno | Centrirana fotografija, ime i EN/SR tekst |
 | 8 | Footer | Korekcije za pregled | Ime, freelance opis, SN Ingenia, privatnost i povratak na vrh |
 | 9 | Završni audit / hosting | Nije započeto | Posle odobrenih sekcija i završnog odobrenja |
 

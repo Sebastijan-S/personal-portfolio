@@ -84,3 +84,10 @@ Završna potvrda: implementacioni commit `77bb47e835d43c7ecee63de8e34248b286551c
 
 - Profilna kreće kada početna tačka dođe do sredine ekrana, prelazi četiri koraka za pet sekundi i ostaje na Isporuci. Korisnik je potvrdio ovo ponašanje.
 - U integrisanom pregledniku potvrđeni su okidač i završetak na desktopu, vertikalan prolaz na mobilnoj širini i zadržavanje krajnje tačke pri povratku u sekciju. Provere su uključile režim smanjenog kretanja.
+
+## Potvrđeni ulasci i centrirano predstavljanje
+
+- Radovi ulaze odozdo kao celina. U Uslugama nazivi ulaze sleva, a opisi zdesna. Na desktopu je potvrđeno da obe sekcije čekaju dok oko 30% njihove visine ne dođe u kadar.
+- Na ekranu od 320 × 420 CSS px potvrđeni su prilagođeni prag za visoku sekciju Radova i prikaz bez horizontalnog prelivanja. Ulazak je proveren i uz smanjeno kretanje.
+- Kontakt i About se prikazuju statično pri skrolovanju. Profilna, ime, naslov i tekst u About sekciji centrirani su na desktopu i telefonu.
+- `npm run check` i statički `npm run build` prolaze. Korisnik je prihvatio ovu iteraciju i odobrio slanje na `main`.

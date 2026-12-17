@@ -53,5 +53,5 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--color-accent); 
   :root { --motion-duration-fast: 160ms; --motion-duration-control: 160ms; --motion-duration-reveal: 160ms; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: 0s !important; }
-  [data-reveal] { transform: none !important; opacity: 1 !important; }
+  [data-reveal="subtle"] { transform: none !important; opacity: 1 !important; }
 }
