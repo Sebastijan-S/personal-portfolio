@@ -7,10 +7,10 @@ import styles from './Sections.module.css';
 export function Contact({ locale }: { locale: Locale }) {
   const t = dictionaries[locale].contactSection;
   const profiles = [
-    { name: 'LinkedIn', href: contacts.linkedin, address: 'linkedin.com/in/sebastijan-sekosan' },
-    { name: 'GitHub', href: contacts.github, address: 'github.com/Sebastijan-S' },
-    { name: 'Instagram', href: contacts.instagram, address: '@sebastijan_99' },
-  ];
+    { icon: 'linkedin', name: 'LinkedIn', href: contacts.linkedin },
+    { icon: 'github', name: 'GitHub', href: contacts.github },
+    { icon: 'instagram', name: 'Instagram', href: contacts.instagram },
+  ] as const;
   return <section id="contact" className={`${styles.section} page-width`} aria-labelledby="contact-title">
     <Reveal className={styles.contactHeading}>
       <p className={styles.eyebrow}>{t.eyebrow}</p>
@@ -20,11 +20,15 @@ export function Contact({ locale }: { locale: Locale }) {
       </h2>
     </Reveal>
     <Reveal><a className={styles.emailLink} href={contacts.emailHref}><span>{contacts.email}</span><Icon name="arrow" /></a></Reveal>
-    <nav className={styles.contactProfiles} aria-label={t.profiles}>
-      {profiles.map(profile => <a key={profile.name} className={styles.profileLink} href={profile.href}>
-        <span className={styles.profileName}>{profile.name}</span><Icon name="arrow" /><span className={styles.profileAddress}>{profile.address}</span>
-      </a>)}
-    </nav>
-    <p className={styles.invitation}>{t.invitation}</p>
+    <div className={styles.contactMeta}>
+      <p className={styles.invitation}>{t.invitation}</p>
+      <nav className={styles.contactProfiles} aria-label={t.profiles}>
+        {profiles.map(profile => (
+          <a key={profile.icon} className={styles.profileLink} href={profile.href} aria-label={profile.name} title={profile.name}>
+            <Icon name={profile.icon} />
+          </a>
+        ))}
+      </nav>
+    </div>
   </section>;
 }

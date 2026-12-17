@@ -1,69 +1,35 @@
-# Nastavak u novom chatu / kod drugog AI asistenta
+# Handoff za novi chat o animacijama
 
-## Ako novi chat ima pristup ovom projektu
-
-Otvori folder `C:/Users/Cebo/Documents/ChatGPT/Personal-Portfolio` i pošalji tekst ispod. Fotografiju, paletu, video i wireframe ne moraš ponovo da šalješ: sačuvani su u folderu. Pristup prethodnom razgovoru ili prijavljenim nalozima nije zamena za čitanje tih fajlova.
+Otvori isti projekat u novom chatu i pošalji tekst iz bloka. Radni folder je `C:/Users/Cebo/Documents/ChatGPT/Personal-Portfolio`.
 
 ```text
-Radimo moj lični portfolio, odvojen od SN Ingenia.
+Nastavljamo moj lični portfolio u C:/Users/Cebo/Documents/ChatGPT/Personal-Portfolio. Ovaj chat je za doradu animacija i ispravke sitnih grešaka koje primetimo usput.
 
-Prvo pročitaj AGENTS.md i PORTFOLIO_PLAN.md u ovom folderu, proveri aktuelne statuse i stvarni kod. Najnovije moje instrukcije imaju prednost nad istorijskim beleškama.
+Prvo pročitaj AGENTS.md, PORTFOLIO_PLAN.md v1.6, VISUAL_DECISIONS.md i poslednje zapise u site/REVIEW.md. Proveri git status i pokreni ili koristi postojeći pregled na 4190 u integrisanom pregledniku. Aktivni kod je u site/. Wireframe v03 i trenutni vizuelni pravac su potvrđeni.
 
-Wireframe v03 i plan su odobreni. Cela one-page stranica je implementirana u site/. Korisnik je 16.12.2026. prihvatio trenutno stanje za sada, zatražio commit / push na GitHub i gašenje porta 4190. Lokalni preview je ugašen; proveri Git log / status za tačan commit i sinhronizaciju. Aktuelni plan je v1.4; pročitaj novije statuse ako postoje.
+Pogledaj referentni snimak reference-assets/animation-reference.mp4 i postojeće efekte na sajtu. Kao prvi korak zajedno uporedimo profilnu i kontakt lepezu, reakciju slova naslova na pokazivač, prelaz navigacije pri skrolu i ulaske sekcija. Video je referenca ponašanja. Raspored, sadržaj i paleta portfolija ostaju polazna tačka.
 
-Pročitaj VISUAL_DECISIONS.md i WIREFRAME_REVIEW_V03.md. Pogledaj odobreni wireframe u wireframe/PORTFOLIO_WIREFRAME.html. Za animacije pregledaj reference-assets/animation-reference.mp4 kada dođe odgovarajuća sekcija. Slika boja je reference-assets/theme-reference.png, a profilna wireframe/assets/sebastijan-profile.webp.
+Tok saradnje je već dorađen po mom zahtevu. Profilna kreće automatski u kadru, ide pet sekundi od Dogovora do Isporuke, vraća se za pet sekundi i ponavlja ciklus. Desktop je horizontalan, telefon vertikalan. Animacija tu radi i kada preglednik prijavljuje smanjeno kretanje. Ima diskretnu kontrolu pauze i nastavlja se pri povratku u kadar.
 
-Konačna paleta: background #111827, foreground #E4E4E7, accent #FF5C5C. Odobreni su Motion, Next.js + TypeScript + CSS Modules, statički export i Instrument Serif + Manrope. Stari hero-preview ima ranije boje i nije gotov sajt. Stvarni kod je u site/.
-
-Rad je pauziran do nove instrukcije. Dalje korekcije mogu ići po sekcijama. Case study stranice, dodatne funkcije i deployment nisu automatski odobreni. Git je na main; origin je https://github.com/Sebastijan-S/personal-portfolio.git. Poslednji zahtev odobrava čuvanje trenutne iteracije na GitHub-u.
-
-Redosled: Navbar → Hero → Selected Work → Services → How we would work → Contact → About Me → Footer.
-
-Vule Still i ShiftFlow su Live. ShiftFlow nema javni link za sada. Opisi i doprinosi su u wireframe/project-content.mjs. Case study stranice dodajemo kasnije. Kontakti i sve ostale dogovorene korekcije su u planu.
-
-Sada mi prvo kratko reci koji je aktuelni odobreni korak i da li ti nedostaje nešto baš za taj korak. Ne traži ponovo materijale koji su već u folderu.
+Motion for React i meko ubrzavanje i usporavanje su odobreni. Proveri desktop, telefon, tastaturu, touch i režim smanjenog kretanja. Koristi postojeći repo portfolija i poštuj moj zahtev za sledeću konkretnu animaciju. Push ili objava slede po mojoj posebnoj instrukciji.
 ```
 
-Za lokalni pregled: `cd site`, `npm ci`, `npm run dev`, pa `http://127.0.0.1:4190/` ili `/sr/`. Za stvarni statički izlaz: `npm run build`, pa `npm run preview`. Ne pokretati oba servera na istom portu. Provere i njihove granice su u `site/REVIEW.md`.
+## Korisne lokacije
 
-## Ako AI nema pristup ovom folderu
-
-Postojeći `PORTFOLIO_HANDOFF.zip` je snapshot **pre odobrenja plana i pre izrade site/**. Za prenos aktuelnog rada prvo obnoviti paket sa novijim dokumentima i izvorima `site/`. Zameni apsolutnu putanju lokacijom na koju je arhiva raspakovana. Ne uključivati instalirane zavisnosti niti izgrađene Next.js izlaze.
-
-Ako upload ZIP-a ili MP4-a nije podržan, pošalji odvojeno:
-
-1. `PORTFOLIO_PLAN.md`, ovaj fajl i `AGENTS.md`.
-2. `wireframe/PORTFOLIO_WIREFRAME.html` ili desktop/mobile SVG dokumente.
-3. `wireframe/project-content.mjs`.
-4. `wireframe/assets/sebastijan-profile.webp`.
-5. `reference-assets/theme-reference.png`.
-6. `reference-assets/animation-reference.mp4` za fazu animacija.
-7. `VISUAL_DECISIONS.md` i `WIREFRAME_REVIEW_V03.md` za istoriju relevantnih odluka.
-
-Za nastavak postojećeg koda preneti izvore `site/`, `package.json` i lock fajl. Prava implementacija i ažurirani plan imaju prednost nad `hero-preview/` i početnom arhivom.
-
-## Šta još treba da dostaviš kasnije
-
-| Kada | Materijal |
+| Šta | Gde |
 | --- | --- |
-| Sada, pregled cele stranice | Korekcije po sekcijama i eksplicitno odobrenje izgleda / sadržaja |
-| Selected Work | Odabrani stvarni screenshotovi oba projekta; po potrebi odobrenje javnog prikaza administracije sa demo / anonimizovanim podacima |
-| Link ka Vule Still, ako ga želiš | Potvrđen URL; asistent prvo proverava već dostupne izvore |
-| ShiftFlow link | Ne dostavlja se za prikaz sada — izričito ostaje bez linka |
-| About Me | Nekoliko istinitih činjenica za kratku biografiju; asistent može sastaviti EN/SR tekst |
-| Work Process | Samo odluka da li želiš cartoon obradu; obična profilna već postoji i dovoljna je |
-| Prvi push | GitHub destinacija je dostavljena; potrebna je instrukcija za push |
-| Završno objavljivanje | Sopstveni domen i odobrenje Cloudflare povezivanja / deploymenta |
+| Video sa referentnim pokretima | `reference-assets/animation-reference.mp4` |
+| Vizuelni dogovor i vremenske tačke u snimku | `VISUAL_DECISIONS.md` |
+| Profilna fotografija i kontakt lepeza | `site/components/sections/ProfileFan.tsx` i `site/public/images/sebastijan-profile.webp` |
+| Interakcija slova u hero naslovu | `site/components/sections/InteractiveTitle.tsx` |
+| Navbar i mobilni meni | `site/components/layout/Navbar.tsx` i `Navbar.module.css` |
+| Ulazak sekcija | `site/components/ui/Reveal.tsx` |
+| Petlja toka saradnje | `site/components/sections/ProcessSteps.tsx` i `ProcessSteps.module.css` |
+| Zajednički easing, trajanja i paleta | `site/lib/motion.ts` i `site/app/globals.css` |
+| Provere i odobreni sadržaj | `site/REVIEW.md` i `PORTFOLIO_PLAN.md` |
 
-**Za sam Navbar već imamo sve osnovne materijale.** Biografija, projektni screenshotovi, domen i cartoon slika ne blokiraju taj korak.
+Lokalni pregled je na [SR](http://127.0.0.1:4190/sr/) i [EN](http://127.0.0.1:4190/). Ako port već radi, osveži karticu. Za ponovno pokretanje koristi `npm run dev` iz `site/`. Statički pregled osvežava `npm run build`, a pokreće `npm run preview` iz istog foldera. Oba servera koriste port 4190.
 
-Ne treba slati `node_modules`, `.next`, `out`, `.env`, lozinke ili pristupne tokene. Instalacija se obnavlja iz lock fajla. Dodatni MCP nije preduslov za dogovorene animacije; sposobnost konkretnog asistenta da pregleda video ili generiše cartoon proverava se kada to zaista bude potrebno.
+Sajt koristi Next.js, TypeScript, CSS Modules, Motion i fontove Instrument Serif i Manrope. Pozadina je `#111827`, primarni tekst `#E4E4E7`, akcenat `#FF5C5C` i neutralni tekst `#A7AFBE`. Neutralna boja važi za poziv „Kratko opiši ideju, cilj i okvir projekta.“
 
-## Provera pre nastavka
-
-- Da li asistent zaista vidi plan i assets, ili ima samo tekst ovog prompta?
-- Da li je pročitao poslednje odobrenje i razlikuje plan od gotove implementacije?
-- Da li koristi koralnu paletu, a ne stare Citrus / Iris / Ice probne kontrole?
-- Da li je odabrao samo trenutnu sekciju?
-
-Handoff je snapshot stanja pri pisanju plana. Posle novih odobrenja koristiti noviji plan i izvore; ne vraćati status na „plan čeka pregled” ako je kasnije stvarno odobren.
+Ako novi chat nema pristup projektu, koristi novi ZIP za animacije. On prenosi aktuelni `site/`, odobreni wireframe, ovaj handoff i referentni video. Zavisnosti se obnavljaju pomoću `npm ci` u `site/`. Poslednje potvrđeno GitHub stanje je commit `f1ed37f` na [main](https://github.com/Sebastijan-S/personal-portfolio/tree/main). Za aktuelne lokalne korekcije koristi ovaj folder ili ZIP.

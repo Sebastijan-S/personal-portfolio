@@ -1,15 +1,16 @@
 # Personal portfolio — centralni plan projekta
 
 **Vlasnik:** Sebastijan Sekosan  
-**Verzija plana:** 1.4 — trenutna iteracija prihvaćena za čuvanje na GitHub-u  
+**Verzija plana:** 1.6 — odobren vizuelni pregled i završne korekcije 17.12.2026.
+
 **Kreirano:** 16.12.2026.  
 **Radni folder:** `C:/Users/Cebo/Documents/ChatGPT/Personal-Portfolio`
 
 ## 1. Trenutno stanje i pravilo nastavka
 
-**Trenutna iteracija prihvaćena je za sada. Najnovija instrukcija: „To je to za sada, uradi push na github i zatvori port”. Korisnik je odobrio commit i normalni push trenutnog stanja na `origin/main`. Lokalni portfolio preview na portu 4190 je ugašen i zatvaranje porta je provereno. Ovo nije zahtev za deployment.**
+**Korisnik je 17.12.2026. prihvatio izgled i sadržaj stranice uz dve završne korekcije. Tok saradnje se pokreće automatski i ponavlja, sa pet sekundi od Dogovora do Isporuke. Poziv za opis projekta koristi neutralnu boju teksta. Korisnik želi da novi chat bude posvećen animacijama i sitnim greškama otkrivenim usput.**
 
-Implementiran je ceo odobreni redosled **Navbar → Hero → Selected Work → Services → How we would work → Contact → About Me → Footer**. GitHub destinacija je `https://github.com/Sebastijan-S/personal-portfolio.git`, podrazumevana grana `main`. Dalji rad i eventualne korekcije čekaju novu korisnikovu instrukciju.
+Implementiran je ceo odobreni redosled **Navbar → Hero → Selected Work → Services → How we would work → Contact → About Me → Footer**. GitHub destinacija je `https://github.com/Sebastijan-S/personal-portfolio.git`, podrazumevana grana `main`.
 
 U prethodnom pregledu ispravljen je Contact hover kontrast i uvedeni su meki easing prelazi za sve animacije. Raspored profilne / lepeze korisniku odgovara. Potom je eksplicitno odobrio ostatak sajta odjednom, čime je promenjen prethodni ritam „sekciju po sekciju” za izradu; vizuelni pregled ostaje po sekcijama.
 
@@ -21,9 +22,9 @@ U prethodnom pregledu ispravljen je Contact hover kontrast i uvedeni su meki eas
 | Izolovana proba navbar + hero | POSTOJI; nije konačna implementacija |
 | Faza 2 — konačni sajt | Cela stranica implementirana; trenutno stanje prihvaćeno za sada |
 | Aktivni obim | Sve sekcije iz odobrenog wireframe-a |
-| Sledeći korak | Rad pauziran do nove instrukcije; korekcije mogu ići po sekcijama |
+| Sledeći korak | Rad na animacijama u novom chatu prema `NEW_CHAT_START.md` |
 | Git / GitHub za portfolio | Prvi sajt commit `77bb47e` uspešno poslat na `origin/main`; lokalni HEAD i GitHub SHA potvrđeni kao jednaki |
-| Lokalni pregled | Port 4190 ugašen 16.12.2026; ponovo pokrenuti po potrebi |
+| Lokalni pregled | Port 4190 ponovo pokrenut 17.12.2026. |
 | Deployment / sopstveni domen | Nije urađeno; čeka završno odobrenje |
 
 Ovaj dokument je centralni izvor važećih odluka. Starije beleške čuvaju istoriju. Najnovije eksplicitne korisnikove instrukcije imaju prednost i upisuju se ovde. Spisak budućih zadataka nije dozvola da se sve implementira odjednom.
@@ -107,7 +108,7 @@ Oba projekta su **Live**, prema korisnikovoj potvrdi. Nema izmišljenih rezultat
 
 - **ShiftFlow za sada nema javni link**, iako je Live. Ne dodavati njegov URL u karticu, metapodatke ili strukturirane podatke bez nove korisnikove instrukcije.
 - Ni Vule Still trenutno nema odobren link u nacrtu; ne izmišljati adresu. Korisnik može kasnije odabrati da ga prikaže.
-- Za sada korišćeni postojeći vizuelni materijal javne Vule Still stranice i stvarni ShiftFlow screenshot demo okruženja. Poreklo je u `reference-assets/PROJECT_VISUAL_SOURCES.md`; korisnik može promeniti izbor pri pregledu. Case study stranice dodaju se kasnije; nema praznih ruta ili nefunkcionalnih dugmadi.
+- Vule Still koristi snimak hero sekcije javnog sajta. ShiftFlow koristi postojeći snimak demo okruženja koji je korisnik prihvatio na pregledu. Opisi su prošireni na osnovu funkcija iz dokumentacije projekata. Poreklo slika je u `reference-assets/PROJECT_VISUAL_SOURCES.md`. Case study stranice dodaju se kasnije.
 - Uklonjeno: „Initial portfolio candidates”, „Status/contribution to confirm”, „Short project context to be added” i vidljivi natpis o rezervisanom mestu za case study linkove.
 - Dodavanje budućih projekata treba da bude unos novog podatka u centralnu kolekciju, bez kopiranja cele sekcije.
 
@@ -131,7 +132,7 @@ Zadržati mirne redove. Uklonjen je uvod „A focused offering. Built around the
 | Build / Razvoj | Development and review of the agreed solution. | Izrada i pregled dogovorenog rešenja. |
 | Deliver / Isporuka | Final checks and project handoff. | Završne provere i predaja projekta. |
 
-Rečenica ispod: **“You review the work at each stage before we move on.”** / **„Pregledaš rad u svakoj fazi pre nego što nastavimo na sledeću.”** Uklonjen je „Draft process…” tekst. Profilna iznad prvog koraka predstavlja marker za kasniju animaciju.
+Profilna prelazi sve četiri tačke kada tok saradnje uđe u kadar. Prolaz od Dogovora do Isporuke traje pet sekundi, uz ease-in-out kod svake tačke. Povratak traje pet sekundi i ciklus se ponavlja. Tačke su centrirane u četiri kolone na desktopu i vertikalno raspoređene na telefonu. Petlja pauzira izvan kadra, a dostupna je i kontrola za pauzu i nastavak. Korisnik je zatražio automatsko pokretanje u svom pregledniku sa smanjenim kretanjem. To važi za tok saradnje. Korisnik je zatražio uklanjanje rečenice o pregledu svake faze.
 
 ### Contact
 
@@ -146,13 +147,13 @@ Email je glavna akcija. Ostaje kratak poziv: “Share a little about your idea, 
 | GitHub | [Sebastijan-S](https://github.com/Sebastijan-S) |
 | Instagram | [@sebastijan_99](https://www.instagram.com/sebastijan_99/) |
 
-Desktop može prikazati tri sekundarna profila u kolonama; mobile ih slaže vertikalno. Nema potrebe za kontakt formom ili posebnim backendom. Eventualno kopiranje emaila mora da prikaže jasnu potvrdu.
+Kontakt koristi tri ikonice iz hero lepeze, sa pristupačnim imenima profila. Poziv za kratak opis projekta koristi neutralnu boju `#A7AFBE`. Podnaslovi radova, usluga, procesa, kontakta i About sekcije koriste koralni akcenat.
 
 ### About Me i Footer
 
-About ostaje na kraju, sa malom fotografijom i sažetim predstavljanjem. Za ovu verziju napisan je kratak EN/SR tekst samo iz potvrđenog imena, oblasti rada i doprinosa projektima Vule Still i ShiftFlow. **Lični biografski tekst i dalje može da se dopuni pri pregledu**; nisu dodati iskustvo u godinama, klijenti, obrazovanje ili lokacija. Nema radnog placeholdera u stranici.
+About ostaje na kraju, sa malom fotografijom i proširenim predstavljanjem na oba jezika. Sebastijan radi samostalno pod freelance brendom SN Ingenia. Tekst opisuje direktnu saradnju sa klijentima, dizajn i razvoj i potvrđene doprinose projektima Vule Still i ShiftFlow.
 
-Footer: ime, kratak profesionalni opis i povratak na vrh. Bez novih tvrdnji ili ponavljanja cele prodajne poruke.
+Footer sadrži ime, opis freelance rada, vezu ka SN Ingenia, povratak na vrh i kratku napomenu o privatnosti za upite mejlom.
 
 ## 5. Paleta i design system
 
@@ -234,7 +235,7 @@ Lokalna video referenca: [reference-assets/animation-reference.mp4](reference-as
 
 - Motion value / spring pristup za česte pointer promene; izbegavati React re-render za svaki pokret miša i stalno čitanje layout-a u petlji.
 - Prednost imaju `transform` i `opacity`. Ne animirati veliki broj geometrijskih svojstava koji izazivaju preslagivanje.
-- `prefers-reduced-motion`: bez pomeranja slova, putovanja avatara, autoplay-a i glatkog skrolovanja; sve ostaje razumljivo i funkcionalno u statičnom stanju.
+- `prefers-reduced-motion`: početno stanje je statično za uobičajene prostorne efekte. Tok saradnje je potvrđeni izuzetak i ima dostupnu pauzu.
 - Touch dobija smislen tap/focus pristup linkovima, bez zavisnosti od hover-a.
 - H1 ostaje jedan čitljiv, pristupačno imenovan naslov; vizuelni spanovi slova ne smeju izazivati duplirano ili slovo-po-slovo čitanje.
 - Proces ne treba da kruži beskonačno. Polazni predlog je jedan kontrolisan prolaz ili praćenje napredovanja kroz sekciju; tačan okidač se pregleda u toj fazi.
@@ -356,10 +357,10 @@ Ne praviti unapred praznu zbirku komponenti i nepotrebne apstrakcije. Kod iz `he
 | 2 | Hero + dogovorene interakcije | Implementirano za pregled | Uključeno novom instrukcijom; čeka korisnikovo vizuelno odobrenje |
 | 3 | Selected Work | Implementirano za pregled | Dve kolone / mobile jedna; stvarni postojeći materijali, oba projekta Live i bez linkova |
 | 4 | Services | Implementirano za pregled | Četiri usluge, bez uklonjenog uvoda |
-| 5 | How we would work | Implementirano za pregled | Originalna mala profilna prati scroll horizontalno / vertikalno; reduced motion statičan |
+| 5 | How we would work | Implementirano | Automatska petlja kroz centrirane korake, po pet sekundi u svakom smeru |
 | 6 | Contact | Implementirano za pregled | Potvrđen email i tri dodatna profila |
 | 7 | About Me | Implementirano za pregled | Kratak istinit EN/SR tekst; opciona lična dopuna pri pregledu |
-| 8 | Footer | Implementirano za pregled | Ime, opis i povratak na vrh |
+| 8 | Footer | Korekcije za pregled | Ime, freelance opis, SN Ingenia, privatnost i povratak na vrh |
 | 9 | Završni audit / hosting | Nije započeto | Posle odobrenih sekcija i završnog odobrenja |
 
 ### Aktuelni implementacioni zadatak — cela stranica

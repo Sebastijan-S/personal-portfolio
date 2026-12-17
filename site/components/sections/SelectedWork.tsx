@@ -12,7 +12,9 @@ export function SelectedWork({ locale }: { locale: Locale }) {
         const content = project.copy[locale];
         return <Reveal key={project.id}><article className={styles.project} aria-labelledby={`${project.id}-title`}>
           <figure className={styles.figure}>
-            <div className={styles.media}><img src={project.image.src} width={project.image.width} height={project.image.height} alt={content.imageAlt} loading="lazy" decoding="async" /></div>
+            <div className={project.image.fit === 'contain' ? `${styles.media} ${styles.heroMedia}` : styles.media}>
+              <img src={project.image.src} width={project.image.width} height={project.image.height} alt={content.imageAlt} loading="lazy" decoding="async" />
+            </div>
             <figcaption className={styles.caption}>{content.imageCaption}</figcaption>
           </figure>
           <div className={styles.projectTitleRow}>

@@ -66,3 +66,16 @@ Granice: browser i dalje prijavljuje reduced motion; pun animirani režim / kret
 Korisnik je zatim prihvatio trenutno stanje za sada i izričito zatražio commit / push na GitHub i gašenje porta. Provereni su radni folder, origin i main; fetch je potvrdio da udaljeni repo još nema istoriju. Odobreno je slanje ove iteracije. Pre čuvanja evidencije ugašen je isključivo Node portfolio preview proces, a port 4190 je potvrđeno zatvoren. Nije tražen deployment. Prethodni QA zapisi ostaju istorija provera i ne predstavljaju potvrdu završenog produkcijskog audita.
 
 Završna potvrda: implementacioni commit `77bb47e835d43c7ecee63de8e34248b286551ccf` uspešno je poslat na `origin/main`; lokalni i udaljeni SHA su jednaki. Port 4190 je ponovo proveren i zatvoren. Ovaj zapis se čuva zasebnim dokumentacionim commitom.
+
+## Korekcije 17.12.2026.
+
+- Prošireni EN/SR opisi Vule Still i ShiftFlow kartica. Vule Still prikazuje isečak stvarnog hero ekrana sa javnog sajta. ShiftFlow koristi postojeći snimak demo okruženja.
+- Proces koristi četiri centrirane tačke i animaciju pri prvom ulasku u kadar. U izolovanom browser testu simuliran je režim sa dozvoljenim kretanjem. Potvrđeni su početna pozicija, automatsko pokretanje i poravnanje avatara sa poslednjom tačkom. U uobičajenom pregledniku sa smanjenim kretanjem potvrđeno je ručno pokretanje do Isporuke.
+- Potvrđene su akcentne boje podnaslova i kontaktnog poziva, pristupačna imena tri društvene ikonice, SN Ingenia link i otvaranje napomene o privatnosti.
+- Lokalni EN prikaz na 320 px i SR prikaz na 390 px provereni su bez horizontalnog prelivanja. TypeScript i produkcijski statički build prolaze. Korekcije su spremne za korisnikov pregled na portu 4190.
+
+## Završne dorade pre chata o animacijama
+
+- Korisnik je prihvatio vizuelni pravac i sadržaj uz dve završne dorade. Profilna sama ulazi u petlju sa pet sekundi od Dogovora do Isporuke i pet sekundi povratka. Poziv za opis projekta koristi neutralni tekst `#A7AFBE`.
+- Na stvarnom SR prikazu sa aktivnim smanjenim kretanjem potvrđeni su automatsko kretanje, prelaz u povratni deo i kontrola pauze. Na EN prikazu od 325 CSS px potvrđen je vertikalni tok bez horizontalnog prelivanja. Korisnikov pregled ostavljen je na SR toku saradnje.
+- TypeScript i statički build prolaze. Nastavak rada opisan je u `NEW_CHAT_START.md`.

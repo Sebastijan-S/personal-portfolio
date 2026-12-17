@@ -38,7 +38,8 @@ export const en = {
       { title: 'Build', description: 'Development and review of the agreed solution.' },
       { title: 'Deliver', description: 'Final checks and project handoff.' },
     ],
-    note: 'You review the work at each stage before we move on.',
+    pauseAnimation: 'Pause process animation',
+    resumeAnimation: 'Resume process animation',
   },
   contactSection: {
     eyebrow: 'Contact', title: 'Let’s make something useful.',
@@ -49,10 +50,19 @@ export const en = {
   },
   about: {
     eyebrow: 'About me', titleLines: ['A person behind', 'the work.'],
-    lead: 'Web & app development. Web & UI design. Custom digital solutions.',
-    body: 'I’m Sebastijan Sekosan, a developer and designer. My contribution to Vule Still and ShiftFlow includes UI design and full-stack development.',
+    lead: 'I’m Sebastijan Sekosan, an independent developer and designer.',
+    body: [
+      'SN Ingenia is my freelance brand. I work directly with clients, handling both the interface and the development from the first sketches through delivery.',
+      'I designed and developed the Vule Still booking experience. On ShiftFlow, I also worked on the scheduling logic that helps a team turn its availability into a weekly plan.',
+    ],
   },
-  footer: { description: 'Web & app development · Web & UI design', backToTop: 'Back to top' },
+  footer: {
+    description: 'Freelance web and app development',
+    backToTop: 'Back to top',
+    privacy: 'Privacy',
+    privacyNote: 'If you email me about a project, I use your email address and message to respond to your enquiry and discuss the work.',
+    privacyContact: 'For privacy questions, email',
+  },
 };
 
 export type Copy = typeof en;

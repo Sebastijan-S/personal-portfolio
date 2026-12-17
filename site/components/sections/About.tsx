@@ -13,7 +13,8 @@ export function About({ locale }: { locale: Locale }) {
       </Reveal>
       <Reveal className={styles.aboutContent}>
         <h2 id="about-title" className={styles.title}>{t.titleLines.map((line, index) => <span key={line}>{index > 0 ? ' ' : ''}{line}</span>)}</h2>
-        <p className={styles.aboutLead}>{t.lead}</p><p className={styles.aboutBody}>{t.body}</p>
+        <p className={styles.aboutLead}>{t.lead}</p>
+        {t.body.map(paragraph => <p className={styles.aboutBody} key={paragraph}>{paragraph}</p>)}
       </Reveal>
     </div>
   </section>;

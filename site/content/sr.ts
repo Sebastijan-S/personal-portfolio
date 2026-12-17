@@ -40,7 +40,8 @@ export const sr: Copy = {
       { title: 'Razvoj', description: 'Izrada i pregled dogovorenog rešenja.' },
       { title: 'Isporuka', description: 'Završne provere i predaja projekta.' },
     ],
-    note: 'Pregledaš rad u svakoj fazi pre nego što nastavimo na sledeću.',
+    pauseAnimation: 'Pauziraj animaciju procesa',
+    resumeAnimation: 'Nastavi animaciju procesa',
   },
   contactSection: {
     eyebrow: 'Kontakt', title: 'Hajde da napravimo nešto smisleno.',
@@ -51,8 +52,17 @@ export const sr: Copy = {
   },
   about: {
     eyebrow: 'O meni', titleLines: ['Iza svakog rešenja,', 'stoji osoba.'],
-    lead: 'Web i app razvoj. Web i UI dizajn. Prilagođena digitalna rešenja.',
-    body: 'Ja sam Sebastijan Sekosan, developer i dizajner. Moj doprinos projektima Vule Still i ShiftFlow obuhvata UI dizajn i kompletan razvoj aplikacija.',
+    lead: 'Ja sam Sebastijan Sekosan, samostalni developer i dizajner.',
+    body: [
+      'SN Ingenia je moj freelance brend. Sa klijentima radim direktno i bavim se i dizajnom interfejsa i razvojem, od prve skice do isporuke.',
+      'Za Vule Still sam dizajnirao i razvio tok zakazivanja termina. Na ShiftFlow-u sam radio i na logici rasporeda koja pomaže timu da na osnovu dostupnosti zaposlenih napravi nedeljni plan smena.',
+    ],
   },
-  footer: { description: 'Web i app razvoj · Web i UI dizajn', backToTop: 'Nazad na vrh' },
+  footer: {
+    description: 'Freelance razvoj sajtova i aplikacija',
+    backToTop: 'Nazad na vrh',
+    privacy: 'Privatnost',
+    privacyNote: 'Ako mi pošalješ upit mejlom, tvoju adresu i sadržaj poruke koristim da odgovorim na upit i dogovorim saradnju.',
+    privacyContact: 'Za pitanja o privatnosti piši na',
+  },
 };

@@ -1,6 +1,6 @@
 # Potvrđene vizuelne odluke
 
-Ovaj zapis čuva potvrđene boje i reference animacija. Wireframe v03 i plan su odobreni. Aktuelni centralni dokument je PORTFOLIO_PLAN.md v1.3. Korisnik je 16.12.2026. naknadno odobrio i izradu ostatka sajta odjednom; cela stranica u `site/` sada čeka zajednički pregled i korekcije po sekcijama.
+Ovaj zapis čuva potvrđene boje i reference animacija. Wireframe v03 i plan su odobreni. Aktuelno stanje je u PORTFOLIO_PLAN.md v1.6. Korisnik je 17.12.2026. prihvatio izgled i sadržaj stranice uz završne dorade toka saradnje i boje kontaktnog poziva. Sledeći razgovor je posvećen animacijama.
 
 ## Dopuna pri pregledu Navbara i Hero-a
 
@@ -47,4 +47,4 @@ Korisnik je zatim ostavio 13 anotacija; primenjene su u wireframeu v03. Detalji 
 
 Korisniku se dopada raspored četiri koraka. Predlog: mala profilna iznad linije prati korake sleva nadesno. Cartoon verzija iste profilne je poželjna opcija ako se jednostavno pripremi; obična profilna je izričito prihvatljiva alternativa. Ne praviti sada animaciju niti novi asset samo zbog wireframea. Mobile prilagoditi vertikalnom toku; reduced motion daje statičan marker. Dodatni MCP nije potreban.
 
-**Implementirano nakon odobrenja cele stranice:** originalna profilna prati scroll napredak kroz Define / Design / Build / Deliver, bez beskonačne petlje. Desktop marker je iznad horizontalne linije; mobile prati vertikalnu liniju. Reduced motion ostavlja marker na početku. Nije generisana cartoon slika. Usluge ostaju otvoreni redovi, projekti su dve kolone od 960 px, a About je iza kontakta.
+**Aktuelno ponašanje od 17.12.2026:** originalna profilna se automatski pokreće kad koraci uđu u kadar. Prolaz Define / Design / Build / Deliver traje pet sekundi uz usporavanje na svakoj tački. Profilna se vraća istim tempom i ponavlja ciklus. Desktop marker je iznad horizontalne linije, a mobilni prati vertikalnu. Animacija pauzira izvan kadra. Diskretna kontrola omogućava pauzu i nastavak u samoj sekciji.
