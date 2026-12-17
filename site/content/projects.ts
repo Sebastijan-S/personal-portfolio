@@ -1,4 +1,5 @@
 import type { Locale } from '../lib/i18n';
+import { sitePath } from '../lib/sitePaths';
 
 type ProjectCopy = { role: string; description: string; imageAlt: string; imageCaption: string };
 type Project = {
@@ -12,7 +13,7 @@ type Project = {
 export const projects: Project[] = [
   {
     id: 'vule-still', name: 'Vule Still', status: 'Live', href: null,
-    image: { src: '/images/vule-still-hero.webp', width: 1250, height: 585, fit: 'contain' },
+    image: { src: sitePath('/images/vule-still-hero.webp'), width: 1250, height: 585, fit: 'contain' },
     copy: {
       en: {
         role: 'UI design & full-stack development',
@@ -30,7 +31,7 @@ export const projects: Project[] = [
   },
   {
     id: 'shiftflow', name: 'ShiftFlow', status: 'Live', href: null,
-    image: { src: '/images/shiftflow-demo.webp', width: 1200, height: 750 },
+    image: { src: sitePath('/images/shiftflow-demo.webp'), width: 1200, height: 750 },
     copy: {
       en: {
         role: 'UI, scheduling logic & full-stack development',

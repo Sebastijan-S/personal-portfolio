@@ -3,6 +3,7 @@
 import { animate, motion, useMotionValue, type MotionStyle } from 'motion/react';
 import { useEffect, useRef } from 'react';
 import { motionTiming } from '../../lib/motion';
+import { profileImagePath } from '../../lib/sitePaths';
 import styles from './ProcessSteps.module.css';
 
 const stepPositions = [0, 1 / 3, 2 / 3, 1];
@@ -53,7 +54,7 @@ export function ProcessSteps({ steps }: { steps: { title: string; description: s
       <li className={styles.track} aria-hidden="true" role="presentation">
         <span className={styles.trackFill} />
         <span ref={travelerRef} className={styles.traveler}>
-          <img src="/images/sebastijan-profile.webp" width="44" height="44" alt="" loading="lazy" />
+          <img src={profileImagePath} width="44" height="44" alt="" loading="lazy" />
         </span>
       </li>
       {steps.map(step => <li key={step.title} className={styles.step}><h3>{step.title}</h3><p>{step.description}</p></li>)}

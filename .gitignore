@@ -7,3 +7,19 @@
 *.log
 site/qa/screenshots/
 PORTFOLIO_HANDOFF.zip
+
+# Local project notes, design references, and prototypes
+/AGENTS.md
+/NEW_CHAT_START.md
+/PORTFOLIO_HANDOFF_MANIFEST.txt
+/PORTFOLIO_PLAN.md
+/README.md
+/TECHNOLOGY_PROPOSAL.md
+/VISUAL_DECISIONS.md
+/WIREFRAME_FEEDBACK.md
+/WIREFRAME_REVIEW_V03.md
+/hero-preview/
+/reference-assets/
+/wireframe/
+/site/README.md
+/site/REVIEW.md

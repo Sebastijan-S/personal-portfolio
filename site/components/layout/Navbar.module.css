@@ -6,6 +6,7 @@
 .desktopNav { display: flex; align-items: center; gap: 8px; margin-left: auto; }
 .desktopNav > a { min-height: 44px; padding: 12px 15px; display: flex; align-items: center; gap: 9px; font-size: .875rem; color: var(--color-muted); transition: color var(--motion-duration-fast) var(--motion-ease), background-color var(--motion-duration-fast) var(--motion-ease), padding var(--motion-duration-control) var(--motion-ease); border-radius: 28px; }
 .desktopNav > a:hover { color: var(--color-foreground); }
+.desktopNavLabel { pointer-events: none; }
 .desktopNav > .contactLink { color: var(--color-foreground); }
 .contactLink img, .contactLink svg { display: block; width: 0; opacity: 0; flex-shrink: 0; transition: width var(--motion-duration-control) var(--motion-ease), margin var(--motion-duration-control) var(--motion-ease), opacity var(--motion-duration-control) var(--motion-ease); }
 .contactLink img { height: 24px; margin-inline-end: -9px; border-radius: 50%; object-fit: cover; }

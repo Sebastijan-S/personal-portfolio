@@ -5,7 +5,8 @@
 .titleLine { display: block; }
 .accentLine { color: var(--color-accent); font-style: italic; }
 .word { white-space: nowrap; }
-.letter { display: inline-block; transform-origin: center 75%; }
+.letterSlot { display: inline-block; }
+.letter { display: block; transform-origin: center 75%; }
 .intro { margin-top: 38px; margin-bottom: 68px; align-self: start; }
 .description { font-size: 1.0625rem; line-height: 1.85; max-width: 31rem; color: var(--color-muted); margin: 0; }
 .ctas { display: flex; gap: 14px; align-items: center; margin-top: 30px; }

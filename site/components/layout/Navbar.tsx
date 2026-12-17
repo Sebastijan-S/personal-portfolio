@@ -5,6 +5,9 @@ import { useEffect, useRef, useState, type KeyboardEvent, type MouseEvent } from
 import { dictionaries, type Locale } from '../../lib/i18n';
 import { contacts } from '../../content/contacts';
 import { easedTransition, motionTiming } from '../../lib/motion';
+import { profileImagePath } from '../../lib/sitePaths';
+import { useDesktopPointerMotion } from '../../lib/useDesktopPointerMotion';
+import { DesktopNavLink } from './DesktopNavLink';
 import { LanguageSwitch } from './LanguageSwitch';
 import { Icon } from '../ui/Icon';
 import styles from './Navbar.module.css';
@@ -13,10 +16,12 @@ export function Navbar({ locale }: { locale: Locale }) {
   const t = dictionaries[locale];
   const [compact, setCompact] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+  const [heroVisible, setHeroVisible] = useState(false);
   const dialog = useRef<HTMLDialogElement>(null);
   const opener = useRef<HTMLButtonElement>(null);
   const pendingDestination = useRef<string | null>(null);
   const reducedMotion = useReducedMotion();
+  const desktopPointerMotion = useDesktopPointerMotion();
   const navItems = Object.entries(t.nav);
 
   useEffect(() => {
@@ -24,6 +29,18 @@ export function Navbar({ locale }: { locale: Locale }) {
     update();
     window.addEventListener('scroll', update, { passive: true });
     return () => window.removeEventListener('scroll', update);
+  }, []);
+
+  useEffect(() => {
+    const hero = document.querySelector('main [data-hero]');
+    if (!hero) return;
+
+    const amount = .15;
+    const observer = new IntersectionObserver(([entry]) => {
+      setHeroVisible(entry.isIntersecting && entry.intersectionRatio >= amount);
+    }, { threshold: amount });
+    observer.observe(hero);
+    return () => observer.disconnect();
   }, []);
 
   useEffect(() => {
@@ -82,14 +99,13 @@ export function Navbar({ locale }: { locale: Locale }) {
     <header className={`${styles.header} ${compact ? styles.compact : ''}`}>
       <div className={`${styles.headerInner} page-width`}>
         <a className={styles.identity} href="#top" aria-label={t.home}>
-          <img src="/images/sebastijan-profile.webp" width="42" height="42" alt="" />
+          <img src={profileImagePath} width="42" height="42" alt="" />
           <span>Sebastijan Sekosan</span>
         </a>
         <nav className={styles.desktopNav} aria-label={t.navigation}>
-          {navItems.map(([id, label]) => <a key={id} href={`#${id}`} className={id === 'contact' ? styles.contactLink : undefined}>
-            {id === 'contact' && <img src="/images/sebastijan-profile.webp" width="24" height="24" alt="" />}
-            {label}{id === 'contact' && <Icon name="arrow" />}
-          </a>)}
+          {navItems.map(([id, label]) => (
+            <DesktopNavLink key={id} id={id} label={label} interactive={desktopPointerMotion && heroVisible} />
+          ))}
         </nav>
         <div className={styles.actions}>
           <LanguageSwitch locale={locale} />
@@ -109,7 +125,7 @@ export function Navbar({ locale }: { locale: Locale }) {
           transition={easedTransition(reducedMotion, motionTiming.control)}>
           <div className={styles.menuHeader}>
             <a className={styles.identity} href="#top" aria-label={t.home} onClick={event => navigateFromMenu(event, 'top')}>
-              <img src="/images/sebastijan-profile.webp" width="40" height="40" alt="" />
+                <img src={profileImagePath} width="40" height="40" alt="" />
               <span>Sebastijan Sekosan</span>
             </a>
             <button autoFocus type="button" className={styles.closeButton} aria-label={t.closeMenu} onClick={() => setMenuOpen(false)}>

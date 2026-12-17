@@ -5,6 +5,7 @@ import { useId, useRef, useState } from 'react';
 import { contacts } from '../../content/contacts';
 import { dictionaries, type Locale } from '../../lib/i18n';
 import { easedTransition, motionTiming } from '../../lib/motion';
+import { profileImagePath } from '../../lib/sitePaths';
 import { Icon, type IconName } from '../ui/Icon';
 import styles from './Hero.module.css';
 
@@ -34,7 +35,7 @@ export function ProfileFan({ locale }: { locale: Locale }) {
           setOpen(clickedOpen.current);
         }} initial={false} animate={{ scale: open && !reducedMotion ? .92 : 1 }}
         transition={easedTransition(reducedMotion)}>
-        <img src="/images/sebastijan-profile.webp" width="64" height="64" alt="Sebastijan Sekosan" />
+        <img src={profileImagePath} width="64" height="64" alt="Sebastijan Sekosan" />
         <span className={styles.profilePlus} aria-hidden="true">{open ? '−' : '+'}</span>
       </motion.button>
       <nav id={panelId} className={styles.fanLinks} aria-label={t.profileLinks} aria-hidden={!open} inert={!open}>

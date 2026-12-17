@@ -7,7 +7,7 @@ import styles from './Hero.module.css';
 
 export function Hero({ locale }: { locale: Locale }) {
   const t = dictionaries[locale];
-  return <section className={`${styles.hero} page-width`} aria-labelledby="hero-label">
+  return <section data-hero className={`${styles.hero} page-width`} aria-labelledby="hero-label">
     <p id="hero-label" className={styles.eyebrow}><span aria-hidden="true" />{t.eyebrow}</p>
     <InteractiveTitle title={t.title} lines={t.titleLines} />
     <Reveal className={styles.intro}>

@@ -16,4 +16,4 @@ export function easedTransition(reducedMotion: boolean | null, duration = motion
 }
 
 // Continuous pointer tracking needs damping rather than a new tween per event.
-export const pointerSpring = { stiffness: 170, damping: 25, mass: 0.7 };
+export const pointerSpring = { stiffness: 200, damping: 18, mass: 0.7 };
