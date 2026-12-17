@@ -79,3 +79,8 @@ Završna potvrda: implementacioni commit `77bb47e835d43c7ecee63de8e34248b286551c
 - Korisnik je prihvatio vizuelni pravac i sadržaj uz dve završne dorade. Profilna sama ulazi u petlju sa pet sekundi od Dogovora do Isporuke i pet sekundi povratka. Poziv za opis projekta koristi neutralni tekst `#A7AFBE`.
 - Na stvarnom SR prikazu sa aktivnim smanjenim kretanjem potvrđeni su automatsko kretanje, prelaz u povratni deo i kontrola pauze. Na EN prikazu od 325 CSS px potvrđen je vertikalni tok bez horizontalnog prelivanja. Korisnikov pregled ostavljen je na SR toku saradnje.
 - TypeScript i statički build prolaze. Nastavak rada opisan je u `NEW_CHAT_START.md`.
+
+## Potvrđena animacija Toka saradnje
+
+- Profilna kreće kada početna tačka dođe do sredine ekrana, prelazi četiri koraka za pet sekundi i ostaje na Isporuci. Korisnik je potvrdio ovo ponašanje.
+- U integrisanom pregledniku potvrđeni su okidač i završetak na desktopu, vertikalan prolaz na mobilnoj širini i zadržavanje krajnje tačke pri povratku u sekciju. Provere su uključile režim smanjenog kretanja.

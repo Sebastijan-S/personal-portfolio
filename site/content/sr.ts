@@ -40,8 +40,6 @@ export const sr: Copy = {
       { title: 'Razvoj', description: 'Izrada i pregled dogovorenog rešenja.' },
       { title: 'Isporuka', description: 'Završne provere i predaja projekta.' },
     ],
-    pauseAnimation: 'Pauziraj animaciju procesa',
-    resumeAnimation: 'Nastavi animaciju procesa',
   },
   contactSection: {
     eyebrow: 'Kontakt', title: 'Hajde da napravimo nešto smisleno.',

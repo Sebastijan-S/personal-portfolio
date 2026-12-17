@@ -1,64 +1,62 @@
 'use client';
 
-import { animate, motion, useInView, useMotionValue, type MotionStyle } from 'motion/react';
-import { useEffect, useRef, useState } from 'react';
+import { animate, motion, useMotionValue, type MotionStyle } from 'motion/react';
+import { useEffect, useRef } from 'react';
 import { motionTiming } from '../../lib/motion';
 import styles from './ProcessSteps.module.css';
 
 const stepPositions = [0, 1 / 3, 2 / 3, 1];
 
-export function ProcessSteps({
-  steps,
-  pauseLabel,
-  resumeLabel,
-}: {
-  steps: { title: string; description: string }[];
-  pauseLabel: string;
-  resumeLabel: string;
-}) {
-  const ref = useRef<HTMLOListElement>(null);
-  const inView = useInView(ref, { amount: 0.2, margin: '0px 0px -72px 0px' });
+export function ProcessSteps({ steps }: { steps: { title: string; description: string }[] }) {
+  const travelerRef = useRef<HTMLSpanElement>(null);
   const progress = useMotionValue(0);
-  const playback = useRef<ReturnType<typeof animate> | null>(null);
-  const [paused, setPaused] = useState(false);
 
   useEffect(() => {
-    const animation = animate(progress, stepPositions, {
-      autoplay: false,
-      duration: 5,
-      ease: motionTiming.ease,
-      repeat: Infinity,
-      repeatType: 'reverse',
-    });
-    playback.current = animation;
-    return () => animation.stop();
+    let observer: IntersectionObserver | undefined;
+    let animation: ReturnType<typeof animate> | undefined;
+
+    function stopWatching() {
+      observer?.disconnect();
+      observer = undefined;
+      window.removeEventListener('resize', watchMidpoint);
+    }
+
+    function watchMidpoint() {
+      const traveler = travelerRef.current;
+      if (!traveler) return;
+
+      observer?.disconnect();
+      // A percentage root margin would use the viewport width.
+      const halfHeight = document.documentElement.clientHeight / 2;
+      observer = new IntersectionObserver(([entry], source) => {
+        if (source !== observer || !entry.isIntersecting || entry.intersectionRatio < 0.5) return;
+
+        stopWatching();
+        animation = animate(progress, stepPositions, {
+          duration: 5,
+          ease: motionTiming.ease,
+        });
+      }, { rootMargin: `0px 0px -${halfHeight}px 0px`, threshold: 0.5 });
+      observer.observe(traveler);
+    }
+
+    watchMidpoint();
+    window.addEventListener('resize', watchMidpoint);
+    return () => {
+      stopWatching();
+      animation?.stop();
+    };
   }, [progress]);
 
-  useEffect(() => {
-    if (inView && !paused) playback.current?.play();
-    else playback.current?.pause();
-  }, [inView, paused]);
-
-  const controlLabel = paused ? resumeLabel : pauseLabel;
   return (
-    <div className={styles.timeline}>
-      <motion.ol ref={ref} className={styles.steps} style={{ '--process-progress': progress } as MotionStyle}>
-        <li className={styles.track} aria-hidden="true" role="presentation">
-          <span className={styles.trackFill} />
-          <span className={styles.traveler}><img src="/images/sebastijan-profile.webp" width="44" height="44" alt="" loading="lazy" /></span>
-        </li>
-        {steps.map(step => <li key={step.title} className={styles.step}><h3>{step.title}</h3><p>{step.description}</p></li>)}
-      </motion.ol>
-      <button
-        type="button"
-        className={styles.motionControl}
-        aria-label={controlLabel}
-        title={controlLabel}
-        data-paused={paused}
-        onClick={() => setPaused(current => !current)}
-      >
-        <span className={paused ? styles.resumeIcon : styles.pauseIcon} aria-hidden="true" />
-      </button>
-    </div>
+    <motion.ol className={styles.steps} style={{ '--process-progress': progress } as MotionStyle}>
+      <li className={styles.track} aria-hidden="true" role="presentation">
+        <span className={styles.trackFill} />
+        <span ref={travelerRef} className={styles.traveler}>
+          <img src="/images/sebastijan-profile.webp" width="44" height="44" alt="" loading="lazy" />
+        </span>
+      </li>
+      {steps.map(step => <li key={step.title} className={styles.step}><h3>{step.title}</h3><p>{step.description}</p></li>)}
+    </motion.ol>
   );
 }

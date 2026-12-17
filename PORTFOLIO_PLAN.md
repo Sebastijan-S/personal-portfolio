@@ -8,7 +8,7 @@
 
 ## 1. Trenutno stanje i pravilo nastavka
 
-**Korisnik je 17.12.2026. prihvatio izgled i sadržaj stranice uz dve završne korekcije. Tok saradnje se pokreće automatski i ponavlja, sa pet sekundi od Dogovora do Isporuke. Poziv za opis projekta koristi neutralnu boju teksta. Korisnik želi da novi chat bude posvećen animacijama i sitnim greškama otkrivenim usput.**
+**Korisnik je 17.12.2026. prihvatio izgled i sadržaj stranice i nastavio pregled animacija. Potvrdio je jednokratnu animaciju Toka saradnje od Dogovora do Isporuke. Poziv za opis projekta koristi neutralnu boju teksta.**
 
 Implementiran je ceo odobreni redosled **Navbar → Hero → Selected Work → Services → How we would work → Contact → About Me → Footer**. GitHub destinacija je `https://github.com/Sebastijan-S/personal-portfolio.git`, podrazumevana grana `main`.
 
@@ -132,7 +132,7 @@ Zadržati mirne redove. Uklonjen je uvod „A focused offering. Built around the
 | Build / Razvoj | Development and review of the agreed solution. | Izrada i pregled dogovorenog rešenja. |
 | Deliver / Isporuka | Final checks and project handoff. | Završne provere i predaja projekta. |
 
-Profilna prelazi sve četiri tačke kada tok saradnje uđe u kadar. Prolaz od Dogovora do Isporuke traje pet sekundi, uz ease-in-out kod svake tačke. Povratak traje pet sekundi i ciklus se ponavlja. Tačke su centrirane u četiri kolone na desktopu i vertikalno raspoređene na telefonu. Petlja pauzira izvan kadra, a dostupna je i kontrola za pauzu i nastavak. Korisnik je zatražio automatsko pokretanje u svom pregledniku sa smanjenim kretanjem. To važi za tok saradnje. Korisnik je zatražio uklanjanje rečenice o pregledu svake faze.
+Kada profilna na početnoj tački stigne do sredine ekrana, automatski prelazi sve četiri tačke za pet sekundi i ostaje na Isporuci. Kretanje blago usporava kod svake tačke. Tačke su centrirane u četiri kolone na desktopu i vertikalno raspoređene na telefonu. Jednokratni prolaz važi i u režimu smanjenog kretanja.
 
 ### Contact
 
@@ -235,10 +235,10 @@ Lokalna video referenca: [reference-assets/animation-reference.mp4](reference-as
 
 - Motion value / spring pristup za česte pointer promene; izbegavati React re-render za svaki pokret miša i stalno čitanje layout-a u petlji.
 - Prednost imaju `transform` i `opacity`. Ne animirati veliki broj geometrijskih svojstava koji izazivaju preslagivanje.
-- `prefers-reduced-motion`: početno stanje je statično za uobičajene prostorne efekte. Tok saradnje je potvrđeni izuzetak i ima dostupnu pauzu.
+- Uz `prefers-reduced-motion` uobičajeni prostorni ulasci su statični. Tok saradnje zadržava potvrđeni jednokratni prolaz.
 - Touch dobija smislen tap/focus pristup linkovima, bez zavisnosti od hover-a.
 - H1 ostaje jedan čitljiv, pristupačno imenovan naslov; vizuelni spanovi slova ne smeju izazivati duplirano ili slovo-po-slovo čitanje.
-- Proces ne treba da kruži beskonačno. Polazni predlog je jedan kontrolisan prolaz ili praćenje napredovanja kroz sekciju; tačan okidač se pregleda u toj fazi.
+- Tok saradnje se pokreće jednom kad profilna na početnoj tački dostigne sredinu ekrana.
 - Ne preuzimati tuđe tekstove, identitet, projekte ili tvrdnju o dostupnosti iz videa.
 - Ne generisati cartoon sada zbog dokumentacije. Kada dođe Work Process, postojeća profilna je dovoljan ulaz za eventualnu obradu; njen rezultat se posebno pregleda.
 
@@ -357,7 +357,7 @@ Ne praviti unapred praznu zbirku komponenti i nepotrebne apstrakcije. Kod iz `he
 | 2 | Hero + dogovorene interakcije | Implementirano za pregled | Uključeno novom instrukcijom; čeka korisnikovo vizuelno odobrenje |
 | 3 | Selected Work | Implementirano za pregled | Dve kolone / mobile jedna; stvarni postojeći materijali, oba projekta Live i bez linkova |
 | 4 | Services | Implementirano za pregled | Četiri usluge, bez uklonjenog uvoda |
-| 5 | How we would work | Implementirano | Automatska petlja kroz centrirane korake, po pet sekundi u svakom smeru |
+| 5 | How we would work | Animacija potvrđena | Jedan automatski prolaz od pet sekundi, od sredine ekrana do Isporuke |
 | 6 | Contact | Implementirano za pregled | Potvrđen email i tri dodatna profila |
 | 7 | About Me | Implementirano za pregled | Kratak istinit EN/SR tekst; opciona lična dopuna pri pregledu |
 | 8 | Footer | Korekcije za pregled | Ime, freelance opis, SN Ingenia, privatnost i povratak na vrh |

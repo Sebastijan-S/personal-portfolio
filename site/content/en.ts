@@ -38,8 +38,6 @@ export const en = {
       { title: 'Build', description: 'Development and review of the agreed solution.' },
       { title: 'Deliver', description: 'Final checks and project handoff.' },
     ],
-    pauseAnimation: 'Pause process animation',
-    resumeAnimation: 'Resume process animation',
   },
   contactSection: {
     eyebrow: 'Contact', title: 'Let’s make something useful.',
