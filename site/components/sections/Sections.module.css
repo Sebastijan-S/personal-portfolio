@@ -34,13 +34,13 @@
 .profileLink { width: 48px; height: 48px; display: grid; place-items: center; border: 1px solid var(--color-border); border-radius: 50%; color: var(--color-foreground); }
 .profileLink:hover, .profileLink:focus-visible { border-color: var(--color-accent); background: var(--color-surface); color: var(--color-accent); }
 .invitation { margin: 0; color: var(--color-muted); font-size: 1rem; line-height: 1.85; }
-.about { text-align: center; }
-.aboutIdentity { margin-bottom: 36px; }
+.aboutIdentity { margin-bottom: 36px; text-align: center; }
 .aboutPhoto { width: 80px; height: 80px; object-fit: cover; border: 1px solid var(--color-border); border-radius: 50%; margin-inline: auto; }
 .aboutName { font-size: 1rem; margin: 14px 0 0; line-height: 1.6; }
-.about > h2 > span { display: block; }
-.aboutLead { font-size: 1.25rem; line-height: 1.7; max-width: 36ch; margin: 32px auto 0; }
-.aboutBody { font-size: 1rem; line-height: 1.9; color: var(--color-muted); max-width: 55ch; margin: 24px auto 0; }
+.aboutContent { max-width: 55ch; margin-inline: auto; text-align: left; }
+.aboutContent > h2 > span { display: block; }
+.aboutLead { font-size: 1.25rem; line-height: 1.7; max-width: 36ch; margin: 32px 0 0; }
+.aboutBody { font-size: 1rem; line-height: 1.9; color: var(--color-muted); margin: 24px 0 0; }
 @media (max-width: 1100px) {
   .projects { gap: 28px; }
   .serviceRow { gap: 40px; }
